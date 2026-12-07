@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>
+            Registro | INK DISTRICT
+        </title>
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet"/>
+        <link href="css/estilos.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark ink-navbar">
+            <div class="container">
+                <a class="navbar-brand brand" href="index.html">
+                    INK
+                    <span>
+                        DISTRICT
+                    </span>
+                </a>
+                <a class="nav-link" href="index.html">
+                    Volver al inicio
+                </a>
+            </div>
+        </nav>
+        <main class="section-space">
+            <div class="container">
+                <div class="form-panel register-panel mx-auto">
+                    <p class="eyebrow">
+                        ÚNETE A INK DISTRICT
+                    </p>
+                    <h1 class="section-title">
+                        Crear
+                        <span>
+                            cuenta.
+                        </span>
+                    </h1>
+                    <p class="muted-copy mb-4">
+                        Completa tus datos para registrarte en nuestro sitio.
+                    </p>
+                    <form id="registerForm">
+                        <div class="row g-3">
+                            <div class="col-12">
+                                <label class="form-label" for="regNombre">
+                                    Nombre completo
+                                </label>
+                                <input class="form-control form-control-dark" id="regNombre" required=""/>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="regDocumento">
+                                    Documento de identificación
+                                </label>
+                                <input class="form-control form-control-dark" id="regDocumento" required=""/>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="regCorreo">
+                                    Correo electrónico
+                                </label>
+                                <input class="form-control form-control-dark" id="regCorreo" required="" type="email"/>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="regUsuario">
+                                    Usuario
+                                </label>
+                                <input class="form-control form-control-dark" id="regUsuario" required=""/>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="regPassword">
+                                    Contraseña
+                                </label>
+                                <input class="form-control form-control-dark" id="regPassword" minlength="6" required="" type="password"/>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="regConfirmar">
+                                    Confirmar contraseña
+                                </label>
+                                <input class="form-control form-control-dark" id="regConfirmar" minlength="6" required="" type="password"/>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-gold w-100" type="submit">
+                                    Crear cuenta
+                                </button>
+                                <p aria-live="polite" class="small mt-3" id="registerMessage">
+                                </p>
+                                <p class="small muted-copy">
+                                    ¿Ya tienes cuenta?
+                                    <a class="gold-link" href="index.html">
+                                        Inicia sesión
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p class="mb-0">
+                    ©
+                    <span id="currentYear">
+                    </span>
+                    INK DISTRICT TATTOO STUDIO. Proyecto académico.
+                </p>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+        </script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js">
+        </script>
+        <script src="js/funciones.js">
+        </script>
+    </body>
+</html>
